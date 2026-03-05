@@ -1,0 +1,5 @@
+*.lock
+project.lock
+.gns3_tmp/
+project-files/captures/
+snapshots/
